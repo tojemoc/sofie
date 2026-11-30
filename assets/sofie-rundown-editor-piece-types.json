@@ -292,6 +292,11 @@
 				"type": "string",
 				"includeInName": true,
 				"default": "Zdroj: "
+			},
+			{
+				"id": "insideIlu",
+				"label": "Inside doublebox ILU window",
+				"type": "boolean"
 			}
 		]
 	},
