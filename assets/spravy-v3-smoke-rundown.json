@@ -2113,6 +2113,40 @@
 			"rundownId": "spravy-v3-smoke",
 			"segmentId": "seg-tema-1",
 			"partId": "part-tema-1-2-syn-cluster-taraba"
+		},
+		{
+			"name": "BGM: bg_music_a.wav",
+			"rank": 5,
+			"float": false,
+			"pieceType": "bg-music",
+			"start": 0,
+			"payload": {
+				"fileName": "loops/bg_music_a.wav"
+			},
+			"editorChecked": false,
+			"id": "part-tema-1-1-ilu-fico-tarabu-bgmusic",
+			"duration": 0,
+			"playlistId": null,
+			"rundownId": "spravy-v3-smoke",
+			"segmentId": "seg-tema-1",
+			"partId": "part-tema-1-1-ilu-fico-tarabu"
+		},
+		{
+			"name": "BGM: bg_music_c.wav",
+			"rank": 5,
+			"float": false,
+			"pieceType": "bg-music",
+			"start": 0,
+			"payload": {
+				"fileName": "loops/bg_music_c.wav"
+			},
+			"editorChecked": false,
+			"id": "part-sport-1-hokej-bgmusic",
+			"duration": 0,
+			"playlistId": null,
+			"rundownId": "spravy-v3-smoke",
+			"segmentId": "seg-sport",
+			"partId": "part-sport-1-hokej"
 		}
 	]
 }
