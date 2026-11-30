@@ -88,10 +88,18 @@ originals stash on the piece and restore on re-arm / re-next / cancel.
 | Region | Layer | FILL `x y xScale yScale` |
 |--------|------:|---------------------------|
 | Story ILU (DoubleBox left) | look 116 | `0.0219 0.0769 0.6802 0.6824` |
-| CAM DoubleBox pane | vMix look-input layer 1 (DVE) | ~80% width, right edge stuck (vMix-side config) |
+| CAM DoubleBox pane | vMix look-input layer 1 (DVE) | blueprint `PGM_DOUBLEBOX_CAMERA_FILL` `0.2 0.072 0.8 0.8` → layer 1 `{zoom 0.8, panX 0.2, panY ~0.06}` |
 | CAM fullscreen (headlines/MOD/ZAVER) | vMix look-input layer 1 | full frame |
 | `db_loop` frame | look 118 | full frame alpha |
 | Headline ILU (LED) | LED 115 | `0.08 0.15 0.62 0.73` (bypass OFF); `0 0 1 1` (bypass ON) |
+
+**Tuning the embedded CAM framing:** the blueprints reassert the look input's
+layer-1 transform on every Take (`vmixLayerTransformFromFill`), so a manual
+vMix tweak on the look input's layer 1 does **not** survive. Tune the camera
+**input's own** position/zoom in the vMix preset instead — Sofie never writes
+to the camera input itself, so it holds for good. To change the pane geometry
+itself, edit `PGM_DOUBLEBOX_CAMERA_FILL`
+(`blueprints/packages/blueprints/src/base/studio/applyConfig/mappings/casparcgLayers.ts`).
 
 Soft compositing needs no luma matte: `db_loop` full-frame alpha + MIXER FILL /
 vMix DVE crop for the windows.
