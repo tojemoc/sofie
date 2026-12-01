@@ -46,10 +46,9 @@
 				"pieceType": "doublebox-ilu"
 			},
 			{
-				"pieceType": "l3d-syn",
+				"pieceType": "l3d-tema",
 				"payload": {
-					"name": "",
-					"role": ""
+					"headline": ""
 				}
 			},
 			{
