@@ -43,6 +43,13 @@ A rundown generated for a day looks into that day's folder. CasparCG must see th
 media tree (directly, synced, or symlinked). The final vMix recording for that show is
 also stored in the same daily folder, beside the clips used for the recording.
 
+Older exports or NAS copies may still have flat paths such as `clips/HEADLINE1.mov`.
+That flat layout is legacy, not the current contract. To migrate a show, create its
+`clips/<yy-mm-dd>/` folder, move only that show's editorial clips and final vMix
+recording there, and update the Rundown Editor `fileName` / `iluFile` values to include
+the date folder. Shared non-editorial media stays flat: `loops/`, `wipes/`, and
+`assets/` are not date-scoped.
+
 ## Implemented automation
 
 Rundown Editor already implements the daily clone mechanism:
