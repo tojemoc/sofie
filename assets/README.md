@@ -55,9 +55,9 @@ Three different strings get confused — keep them separate:
 
 | Role | Example | Notes |
 |------|---------|--------|
-| **Disk filename** | `clips/HEADLINE1.mov` (or `.mp4`) | Real file under `casparcgMediaFolder` / ingest root |
-| **Piece / ExpectedPackage path** | Prefer disk name with extension for clips (`clips/HEADLINE1.mov`) | Package Manager `LOCAL_FOLDER` looks up this exact relative path |
-| **Caspar PLAY path** | `clips/HEADLINE1` | What blueprints put on the timeline after `toCasparPlayPath` (strips `.mp4`/`.mov`/…). Caspar resolves it to the on-disk file |
+| **Disk filename** | `clips/<yy-mm-dd>/HEADLINE1.mov` (or `.mp4`) | Real file under `casparcgMediaFolder` / ingest root |
+| **Piece / ExpectedPackage path** | Prefer disk name with extension for clips (`clips/<yy-mm-dd>/HEADLINE1.mov`) | Package Manager `LOCAL_FOLDER` looks up this exact relative path |
+| **Caspar PLAY path** | `clips/<yy-mm-dd>/HEADLINE1` | What blueprints put on the timeline after `toCasparPlayPath` (strips `.mp4`/`.mov`/…). Caspar resolves it to the on-disk file |
 
 CLS media listings also omit extensions; that is Caspar’s inventory display, **not** the contract for RE payloads or Package Manager paths. This blueprints stack uses extensionless values only as **PLAY** paths (and for some loops/wipes/assets piece `fileName`s that are then mapped for PM via `toPackageManagerPath` → `.mov`).
 
@@ -67,7 +67,7 @@ that needs the **disk filename including extension**. Demo blueprints map
 extensionless `loops/` / `wipes/` / `assets/` PLAY-style paths to `.mov` when
 emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
 `toCasparPlayPath`. Prefer storing clips with their real extension
-(disk: `clips/HEADLINE1.mov`) so PM does not have to guess.
+(disk: `clips/<yy-mm-dd>/HEADLINE1.mov`) so PM does not have to guess.
 
 ```text
 <casparcgMediaFolder>/
@@ -79,15 +79,22 @@ emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
   wipes/wipe_mask.mov         ← optional STING-trial B/W luma matte for classical wipe
   wipes/wipe_pm.mov           ← optional STING-trial premultiplied colour overlay
   assets/intro_michal.mov     ← disk; intro piece `fileName` often `assets/intro_michal`
-  clips/HEADLINE1.mov         ← disk filename (ILU / VT); PLAY → `clips/HEADLINE1`
-  clips/ILU ….mp4
-  clips/SYN ….mp4
+  clips/<yy-mm-dd>/HEADLINE1.mov
+                              ← daily disk filename (ILU / VT); PLAY → `clips/<yy-mm-dd>/HEADLINE1`
+  clips/<yy-mm-dd>/ILU ….mp4
+  clips/<yy-mm-dd>/SYN ….mp4
 ```
 
-- Two levels only: `<subdir>/<file>` — no `spravy/<rundownId>/…` nesting.
+- Editorial clips are date-scoped: `clips/<yy-mm-dd>/<file>`. Loops, wipes, and assets
+  remain two levels (`<subdir>/<file>`). There is no `spravy/<rundownId>/…` nesting.
+- Legacy flat clip paths (`clips/HEADLINE1.mov`) predate the daily-folder contract. To
+  migrate a show, create its `clips/<yy-mm-dd>/` folder, move only that show's editorial
+  clips and final vMix recording there, and update the Rundown Editor `fileName` /
+  `iluFile` values to include the date folder. Do not move `loops/`, `wipes/`, or
+  `assets/` into the date folder.
 - Rundown Editor `mediaPick.subdir` (`loops` / `wipes` / `clips` / `assets`) only
   scopes the picker UI under the ingest root — the saved `fileName` must include
-  the subdir.
+  the full relative path, including `clips/<yy-mm-dd>/` for editorial clips.
 - `bg-loop` plays on LED ClipPlayer1 (layer 110) only. Baseline loops
   `loops/bg_loop` at priority 0; a `bg-loop` piece overrides at priority 1.
   There is **no** PGM companion/`bg_loop` fallback on ClipPlayer2.
@@ -126,7 +133,7 @@ emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
   SFX is embedded in the `.mov`; Sisyfos playback channels are force-muted for
   the wipe window so the SFX is isolated.
 - `intro` must PLAY on **PGM** (target layer 210). A `404` on
-  `PLAY … "clips/HEADLINE1"` means the file is missing from the Caspar
+  `PLAY … "clips/<yy-mm-dd>/HEADLINE1"` means the file is missing from the Caspar
   media folder — ingest/copy it; the rundown path is already correct.
 - Do **not** put loops under `clips/` — those are editorial clips.
 - HTML templates (`gfx/l3d-headline`, `gfx/l3d-tema`, …) live under Caspar

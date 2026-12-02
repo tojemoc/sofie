@@ -4,6 +4,7 @@ Canonical operator sequence for `assets/spravy-v3-smoke-rundown.json` and the
 hypercomposed Caspar stack. Topology: [`OUTPUT_TOPOLOGY.md`](./OUTPUT_TOPOLOGY.md).
 Durable ch/layer inventory: [`CASPAR-DURABLE-LAYER-MAP.md`](./CASPAR-DURABLE-LAYER-MAP.md).
 DoubleBox geometry: [`DOUBLEBOX-PGM.md`](./DOUBLEBOX-PGM.md).
+Prerecorded daily workflow/source of truth: [`PRERECORDED-DAILY-WORKFLOW.md`](./PRERECORDED-DAILY-WORKFLOW.md).
 
 ## Spine (5 topics — smoke 15.9.2026)
 
