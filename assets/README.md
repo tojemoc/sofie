@@ -74,7 +74,7 @@ emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
   loops/bg_loop.mov           ← disk; PLAY / piece path often `loops/bg_loop`
   loops/db_loop.mov           ← DoubleBox compositing frame (alpha, 32s, bg_loop baked in)
   loops/bg_music_a.wav        ← A-block background music
-  loops/bg_music_c.wav        ← C-block background music (from Šport)
+  loops/bg_music_c.wav        ← C-block background music (declared from Šport)
   wipes/wipe.mov              ← disk; PLAY / piece path often `wipes/wipe` (SFX embedded)
   wipes/wipe_mask.mov         ← optional STING-trial B/W luma matte for classical wipe
   wipes/wipe_pm.mov           ← optional STING-trial premultiplied colour overlay
@@ -105,8 +105,8 @@ emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
   `loops/bg_music_c.wav` in piece `fileName` so ExpectedPackage /
   `LOCAL_FOLDER` match the real files (extensionless `loops/` paths are mapped
   to `.mov` by `toPackageManagerPath`, which is wrong for `.wav`). Smoke includes
-  a `bg-music` piece on the first Téma part and a swap piece on Sport. During
-  Intro the bed is muted (blueprints `mixer.volume: 0` override).
+  a `bg-music` bed-A piece on `HEADLINE1` and a bed-C swap piece on the first
+  Šport part. During Intro the bed is muted (blueprints `mixer.volume: 0` override).
 - Wipe default duration in blueprints is **2500 ms** (full stinger overlay). The
   **cut point** — when the screen is fully covered and underlying content switches
   — defaults to **380 ms** (19 frames @ 50 fps) and is editable per wipe piece via
