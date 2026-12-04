@@ -26,7 +26,9 @@ Prerecorded daily workflow/source of truth: [`PRERECORDED-DAILY-WORKFLOW.md`](./
 | 13 | Outro | `zaver_loop` | `assets/outro` on layer 210 (above everything); mute look-channel audio (SYN / VT / weather) + **no** kolíska / countup SFX | — |
 
 `under_db_loop` is the section-framing LED loop for look-bearing parts in téma/SJV/ŠPORT
-segments and for actual DoubleBox looks; baseline `bg_loop` returns outside those parts.
+segments and for actual DoubleBox looks. Closing segments are the other exception:
+`zaver_loop` is used through Závěr/Avízo and the Outro. Baseline `bg_loop` applies outside
+those sections.
 
 ## Templates (demo-assets)
 

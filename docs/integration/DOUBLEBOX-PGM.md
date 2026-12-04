@@ -18,8 +18,9 @@ DoubleBox look (claimed slot's channel)
 └────────────────────────────────────────────────────────────┘
 ```
 
-**LED rule:** headline ILU + `loops/bg_loop` only (baseline layer 110, plus pod /
-testframe / headline SFX). No `l3d-*`, no intro, no db_loop, no story VT on LED.
+**LED rule:** in DoubleBox story sections the background is `loops/under_db_loop`
+(baseline layer 110, plus headline ILU / pod / testframe / headline SFX). No `l3d-*`,
+no intro, no db_loop, no story VT on LED.
 
 ---
 
