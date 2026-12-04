@@ -161,7 +161,8 @@ log) and the look NDI feeds; legacy → watch PGM ch2, confirm hot `PLAY 2-20x`
 
 ## Smoke checklist
 
-1. Media on disk: `loops/db_loop`, `loops/bg_loop`, `assets/intro_*`,
+1. Media on disk: `loops/db_loop`, `loops/bg_loop`, `loops/under_db_loop`,
+   `loops/zaver_loop`, `assets/intro_*`,
    `assets/outro`, `assets/bg_pocasie`, `assets/countup`, `wipes/*` (legacy mode).
 2. Templates: `<template-path>/gfx/*.html` from `demo-assets/template/` (no build).
 3. `caspar.config`: ≥4 channels (vMix) / ≥5 (legacy with cam ingest).
