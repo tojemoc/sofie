@@ -171,7 +171,6 @@ Opened once; looks sample via `PLAY {3|4}-115 route://5`. Never a second
 | `assets/pod_headline` | 1-112 | Headline pod underlay |
 | `assets/headline_sfx` | 1-80 / PGM 80 | Headline sting hit |
 | `assets/testframe` | 1-114 | Pre-first-Take calibration |
-| `gfx/logo-counter` | PGM 123 | Logo + elapsed counter |
 | `assets/intro_*` / `assets/outro` | PGM 210 | Znelka / outro overlays |
 | `assets/bg_pocasie` | look 116 | Weather map under `gfx/pocasie` |
 | `clips/*` | LED 115 (headline/zaver); look 116 (ILU); look 120/111 (SYN/VT) | Rundown-specific |
@@ -189,6 +188,7 @@ Opened once; looks sample via `PLAY {3|4}-115 route://5`. Never a second
 | `gfx/pocasie` | look 121 | Weather HTML (warm-loads via idle preview) |
 | `gfx/headline-fallback` | LED 121 (optional) | ILU chrome only |
 | `gfx/outro` / `gfx/logo-bug` / `gfx/source` | PGM | Overlays |
+| `gfx/logo-counter` | PGM 123 | Logo + elapsed counter |
 
 ---
 
