@@ -14,16 +14,19 @@ Prerecorded daily workflow/source of truth: [`PRERECORDED-DAILY-WORKFLOW.md`](./
 | 2 | Intro | `bg_loop` only | Intro overlay (`assets/intro_*`) on PGM layer 210 | — |
 | 3 | MOD | `bg_loop` | Fullscreen cam + `l3d-mod` | — |
 | 4 | Topic DoubleBox | `under_db_loop` (left half black / right half pre-rendered) | `db_loop` (118) over CAM pane + ILU left + topic L3D + bug | Stinger into topic / new story |
-| 5 | Topic SYN | `bg_loop` | Fullscreen SYN + timed `l3d-syn` (+ optional Zdroj) | **Hard cut** from DB (no wipe) |
-| 6 | SYN → SYN | `bg_loop` | Hard cut; L3D duration ends before next SYN | **Hard cut** |
-| 7 | SYN → DB (same topic) | `bg_loop` | Back to DoubleBox | **Hard cut** |
-| 8 | SYN → new topic | `bg_loop` | DoubleBox | **Stinger** |
-| 9 | SJV (3–5 SYNs) | `bg_loop` | Timed `l3d-sjv` over SYNs | `wipes/wipe_sjv` → Stinger2 on **first SYN** |
-| 10 | Šport (2–5) | `bg_loop` | Timed `l3d-sport` (`kicker=ŠPORT`) | `wipes/wipe_sport` → Stinger3 on **first SYN** |
+| 5 | Topic SYN | `under_db_loop` | Fullscreen SYN + timed `l3d-syn` (+ optional Zdroj) | **Hard cut** from DB (no wipe) |
+| 6 | SYN → SYN | `under_db_loop` | Hard cut; L3D duration ends before next SYN | **Hard cut** |
+| 7 | SYN → DB (same topic) | `under_db_loop` | Back to DoubleBox | **Hard cut** |
+| 8 | SYN → new topic | `under_db_loop` | DoubleBox | **Stinger** |
+| 9 | SJV (3–5 SYNs) | `under_db_loop` | Timed `l3d-sjv` over SYNs | `wipes/wipe_sjv` → Stinger2 on **first SYN** |
+| 10 | Šport (2–5) | `under_db_loop` | Timed `l3d-sport` (`kicker=ŠPORT`) | `wipes/wipe_sport` → Stinger3 on **first SYN** |
 | 11 | Počasie | `bg_loop` | Transparent `gfx/pocasie` over `assets/bg_pocasie` on the claimed look + logo-bug | `wipes/wipe_pocasie` → Stinger4 + clear previous look's clip/CAM/`db_loop` |
 | 12 | Odporúčanie / Závěr Avízo | `zaver_loop` + windowed `ilu-zaver` (~60%) on LED 115 | Full-look CAM + `l3d-odporucanie` — **no** `db_loop`, nothing routed to LED | Normal stinger |
-| 12b | optional SYN | `bg_loop` | Hard cut ILU↔SYN | Hard cut |
-| 13 | Outro | `bg_loop` | `assets/outro` on layer 210 (above everything); mute look-channel audio (SYN / VT / weather) + **no** kolíska / countup SFX | — |
+| 12b | optional SYN | `zaver_loop` | Hard cut ILU↔SYN | Hard cut |
+| 13 | Outro | `zaver_loop` | `assets/outro` on layer 210 (above everything); mute look-channel audio (SYN / VT / weather) + **no** kolíska / countup SFX | — |
+
+`under_db_loop` is the section-framing LED loop for look-bearing parts in téma/SJV/ŠPORT
+segments and for actual DoubleBox looks; baseline `bg_loop` returns outside those parts.
 
 ## Templates (demo-assets)
 
@@ -53,8 +56,10 @@ than the clip so it cannot overflow into the next SYN even if Takes are early.
   stays on the clip layer). The CEF warm-loads off-air via the idle preview and the
   on-air replay fires at wipe end (2000 ms).
 - Weather bypass clip (when wired): PLAY `assets/weather` premade animation.
-- Outro: PLAY `assets/outro` on PGM intro layer 210 (jingle); vMix beds fade out over the first second and stop at +1 s; mute active-look clip
-  audio (SYN / VT / weather on the look channels) while it plays; kolíska beds + countup stay
+- Outro: PLAY `assets/outro` on PGM intro layer 210 (jingle); the active vMix bed fades
+  out over the first second, inactive beds stay muted at zero, and all bed inputs stop at
+  +1 s; mute active-look clip audio (SYN / VT / weather on the look channels) while it
+  plays; kolíska beds + countup stay
   muted for the rundown after (no music restart); freeze last frame.
 - Headlines: each Take also PLAYs `assets/headline_sfx` (disk `headline_sfx.wav`) on
   LED+PGM audio beds, delayed **400 ms** on a segment's first headline and **300 ms**
@@ -62,7 +67,7 @@ than the clip so it cannot overflow into the next SYN even if Takes are early.
   (`headline`/`subline`) — the Headline ILU piece is media/bypass/`volume` only;
   payload `headline`/`subline` on that piece type are ignored.
 - Závěr + Avízo: `ilu-zaver` windowed (~`PGM_DOUBLEBOX_ILU_FILL`, ≈60–68%) on **LED 115**
-  over `bg_loop`. The claimed look keeps fullscreen CAM + `l3d-odporucanie` — never
+  over `zaver_loop`. The claimed look keeps fullscreen CAM + `l3d-odporucanie` — never
   routed to LED, never composed as DoubleBox (`isDoubleBoxLook` veto).
 
 ## ILU bypass

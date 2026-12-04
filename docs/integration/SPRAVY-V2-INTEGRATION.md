@@ -71,7 +71,7 @@ templates expose `window.play() / stop() / update(data)`.
 
 ```text
 <media-path>/
-  loops/    bg_loop, db_loop, bg_music_{a,c}
+  loops/    bg_loop, under_db_loop, zaver_loop, db_loop, bg_music_{a,c,d}
   clips/    ILU, VT, VO, SYN (rundown-specific)
   wipes/    wipe{,_sjv,_sport,_pocasie}  (legacy overlay mode; vMix uses stingers)
   assets/   pod_headline, headline_sfx, testframe, countup, intro_*, outro, bg_pocasie
