@@ -157,7 +157,7 @@ Legacy Caspar-switched looks use clip layer **111** instead of 120 (below CAM).
 | 80 | Audio bed (legacy PGM bed; vMix beds live in vMix) | `casparcg_audio_bed_pgm` |
 | 121 | Headline L3Ds + MOD nameplate (clean GFX) | `casparcg_graphics_headline` |
 | 122 | — unused (`GraphicsLowerThirdB` declared, never mapped) | — |
-| 123 | Logo / countup `assets/countup` | `casparcg_graphics_logo` |
+| 123 | Logo / counter `gfx/logo-counter` | `casparcg_graphics_logo` |
 | 210 | Intro / znelka / outro `assets/intro_*`, `assets/outro` | `casparcg_intro_player_pgm` |
 | 205–208 | **Legacy only:** alpha wipe overlays | `casparcg_effects_player_pgm*` |
 | 110/111 | **Legacy only:** always-live routes | `casparcg_pgm_route*` |

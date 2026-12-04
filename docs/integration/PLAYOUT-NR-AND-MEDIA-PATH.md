@@ -15,7 +15,7 @@ marked that ExpectedPackage **not ready**.
 | Voice Over | SYN / VO clip under `clips/…` (media file) |
 | ILU | Headline illustration clip (`clips/HEADLINE*.mov`, etc.) |
 | Lower Third | DoubleBox ILU media (or legacy L3D package) |
-| Logo | Countup / logo-bug asset (`assets/countup`) |
+| Logo | Logo / elapsed counter template (`gfx/logo-counter`) |
 | Audio Bed | `loops/bg_music_*` |
 | PGM DoubleBox frame | `loops/db_loop` |
 

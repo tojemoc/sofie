@@ -129,7 +129,7 @@ emitting ExpectedPackages (`toPackageManagerPath`); timeline `PLAY` still uses
   Blueprints reserve ≥2500 ms look-MEDIA postroll by default; a cutPoint above
   that window needs matching longer postroll (within a segment, blueprints raise
   the previous part to the next wipe's cutPoint). On a wiped first DoubleBox,
-  `assets/countup` also starts at that cut (under the wipe), not at Take. Wipe
+  `gfx/logo-counter` is also revealed at that cut (under the wipe), not at Take. Wipe
   SFX is embedded in the `.mov`; Sisyfos playback channels are force-muted for
   the wipe window so the SFX is isolated.
 - `intro` must PLAY on **PGM** (target layer 210). A `404` on

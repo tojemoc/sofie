@@ -85,7 +85,7 @@ The desired future refinement is segment-level re-takes without destructive edit
    recording.
 3. The final export stitches the best take of each segment: the bad portion is replaced
    by the later successful segment recording, without manual postproduction.
-4. `countup.mov` becomes the logical show clock rather than a simple wall-clock countup.
+4. `gfx/logo-counter` becomes the logical show clock rather than a simple wall-clock counter; Sofie sends exact elapsed-second CG UPDATEs at the milestones.
    It represents seconds elapsed from the logical beginning of the show, so it can be
    paused, rewound, or set to a timestamp when the operator breaks linear flow and redoes
    a take.

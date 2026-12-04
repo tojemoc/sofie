@@ -103,7 +103,7 @@ no routes, no wipes, no cam.
 | 80 | `casparcg_audio_bed_pgm` | `loops/bg_music_{a\|c\|d}` | PGM-side bed mirror |
 | 121 | `casparcg_graphics_headline` | `gfx/l3d-headline`, `gfx/l3d-mod` | Headline L3Ds + MOD nameplate (clean GFX) |
 | 122 | — | — | Declared (`PgmChannelLayers.GraphicsLowerThirdB`), never mapped |
-| 123 | `casparcg_graphics_logo` | `assets/countup` LOOP + opacity | Logo/countup — above everything |
+| 123 | `casparcg_graphics_logo` | `gfx/logo-counter` TEMPLATE + CG UPDATE | Logo/counter — above everything |
 | 210 | `casparcg_intro_player_pgm` | `assets/intro_*`, `assets/outro` | Intro/znelka/outro — never LED |
 | 990 | `casparcg_debug_label_pgm` | — | Optional |
 
@@ -138,7 +138,7 @@ Stingers: `wipe`→Stinger1, `wipe_sjv`→Stinger2, `wipe_sport`→Stinger3,
 |------:|------------|---------|
 | 80 | `casparcg_audio_bed_pgm` | bed mirror |
 | 110 / 111 | `casparcg_pgm_route_a` / `casparcg_pgm_route` | `route://3` / `route://4` always-live, MIXER cut |
-| 123 | `casparcg_graphics_logo` | `assets/countup` |
+| 123 | `casparcg_graphics_logo` | `gfx/logo-counter` |
 | 205–208 | `casparcg_effects_player_pgm{,_sjv,_sport,_pocasie}` | `wipes/wipe*` — one layer per file so PRELOAD can't evict |
 | 210 | `casparcg_intro_player_pgm` | `assets/intro_*` / `assets/outro` |
 
@@ -171,7 +171,7 @@ Opened once; looks sample via `PLAY {3|4}-115 route://5`. Never a second
 | `assets/pod_headline` | 1-112 | Headline pod underlay |
 | `assets/headline_sfx` | 1-80 / PGM 80 | Headline sting hit |
 | `assets/testframe` | 1-114 | Pre-first-Take calibration |
-| `assets/countup` | PGM 123 | Logo + countup |
+| `gfx/logo-counter` | PGM 123 | Logo + elapsed counter |
 | `assets/intro_*` / `assets/outro` | PGM 210 | Znelka / outro overlays |
 | `assets/bg_pocasie` | look 116 | Weather map under `gfx/pocasie` |
 | `clips/*` | LED 115 (headline/zaver); look 116 (ILU); look 120/111 (SYN/VT) | Rundown-specific |
