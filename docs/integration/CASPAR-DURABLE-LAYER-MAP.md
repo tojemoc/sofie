@@ -24,9 +24,9 @@ are stable.
 
 | Layer | Mapping id | Payload | When |
 |------:|------------|---------|------|
-| 80 | `casparcg_audio_bed` | `loops/bg_music_{a\|c}` LOOP + `assets/headline_sfx` hits | Baseline/segment beds; headline Take stings |
+| 80 | `casparcg_audio_bed` | `loops/bg_music_{a\|c\|d}` LOOP + `assets/headline_sfx` hits | Baseline/segment beds; headline Take stings |
 | 100 | `casparcg_clip_player_preview` | — | Softie preview only |
-| 110 | `casparcg_clip_player1` | `loops/bg_loop` LOOP | Always (baseline) |
+| 110 | `casparcg_clip_player1` | `loops/bg_loop` / `loops/under_db_loop` / `loops/zaver_loop` LOOP | Baseline; pre-rendered DoubleBox/closing swaps |
 | 112 | `casparcg_led_pod_headline` | `assets/pod_headline` | Headlines segment |
 | 114 | `casparcg_led_testframe` | `assets/testframe` | Pre-first-Take calibration |
 | 115 | `casparcg_ilu_player` | `clips/<headline>` / `clips/<zaver>` | Headline ILU; ilu-zaver avízo (PRELOAD lookahead so the Take is hot) |
@@ -100,7 +100,7 @@ no routes, no wipes, no cam.
 
 | Layer | Mapping id | Payload | When |
 |------:|------------|---------|------|
-| 80 | `casparcg_audio_bed_pgm` | `loops/bg_music_{a\|c}` | PGM-side bed mirror |
+| 80 | `casparcg_audio_bed_pgm` | `loops/bg_music_{a\|c\|d}` | PGM-side bed mirror |
 | 121 | `casparcg_graphics_headline` | `gfx/l3d-headline`, `gfx/l3d-mod` | Headline L3Ds + MOD nameplate (clean GFX) |
 | 122 | — | — | Declared (`PgmChannelLayers.GraphicsLowerThirdB`), never mapped |
 | 123 | `casparcg_graphics_logo` | `assets/countup` LOOP + opacity | Logo/countup — above everything |
@@ -163,6 +163,8 @@ Opened once; looks sample via `PLAY {3|4}-115 route://5`. Never a second
 | PLAY path | Channels / layers | Role |
 |-----------|-------------------|------|
 | `loops/bg_loop` | 1-110 always; look 110 sticky | Baseline underlay |
+| `loops/under_db_loop` | 1-110 | Pre-rendered section/DoubleBox framing loop |
+| `loops/zaver_loop` | 1-110 | Closing-section LED loop |
 | `loops/db_loop` | look 118 | DoubleBox alpha frame (aka `dp_loop` on disk) |
 | `loops/bg_music_{a,c}` | 1-80 (+ 2/4-80 legacy) | Kolíska beds (a=main, c=Šport) |
 | `wipes/wipe{,_sjv,_sport,_pocasie}` | legacy PGM 205–208 | Alpha wipe overlays (vMix uses stingers instead) |
