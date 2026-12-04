@@ -66,7 +66,7 @@ only the **global patch** above applies.
 1. **Lower OBS Virtual Camera output** to 1280×720 in OBS → Tools → Virtual Camera.
 2. **Reduce concurrent producers** on PGM channel 2 (fewer simultaneous file loops during camera
    stress tests).
-3. **Deploy current demo blueprints** so `assets/countup` is not in rundown baseline — countup
+3. **Deploy current demo blueprints** so `gfx/logo-counter` is not in rundown baseline — the counter
    latency lines at ~109 s often mean the old bundle still loads countup from segment 0.
 4. **Close other DShow consumers** (only one Caspar producer per virtual camera).
 5. **Demo blueprints (post route/cam fix):** camera look mappings use `LookaheadMode.NONE`

@@ -15,9 +15,10 @@ marked that ExpectedPackage **not ready**.
 | Voice Over | SYN / VO clip under `clips/…` (media file) |
 | ILU | Headline illustration clip (`clips/HEADLINE*.mov`, etc.) |
 | Lower Third | DoubleBox ILU media (or legacy L3D package) |
-| Logo | Countup / logo-bug asset (`assets/countup`) |
 | Audio Bed | `loops/bg_music_*` |
 | PGM DoubleBox frame | `loops/db_loop` |
+
+`gfx/logo-counter` is deliberately absent from this table: it is an HTML template under Caspar template-path, not a media ExpectedPackage verified by Package Manager.
 
 **How to read a useful warning after the path is fixed**
 
