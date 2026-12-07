@@ -9,9 +9,9 @@
 		"showInToolbar": true,
 		"payload": [],
 		"defaultParts": [
-			{ "partType": "ilu", "name": "ILU 1" },
-			{ "partType": "ilu", "name": "ILU 2" },
-			{ "partType": "ilu", "name": "ILU 3" }
+			{ "partType": "ilu", "name": "Headline 1" },
+			{ "partType": "ilu", "name": "Headline 2" },
+			{ "partType": "ilu", "name": "Headline 3" }
 		]
 	},
 	{

@@ -75,8 +75,8 @@
 	{
 		"id": "bg-loop",
 		"entityType": "piece",
-		"name": "Background loop",
-		"shortName": "BG",
+		"name": "Pozadie",
+		"shortName": "Pozadie",
 		"colour": "#4a5568",
 		"includeTypeInName": true,
 		"payload": [
@@ -93,8 +93,8 @@
 	{
 		"id": "bg-music",
 		"entityType": "piece",
-		"name": "Background music",
-		"shortName": "BGM",
+		"name": "Music Bed",
+		"shortName": "Music Bed",
 		"colour": "#4a7568",
 		"includeTypeInName": true,
 		"payload": [
@@ -208,8 +208,8 @@
 	{
 		"id": "l3d-syn",
 		"entityType": "piece",
-		"name": "L3D SYN",
-		"shortName": "L3DS",
+		"name": "L3D Synchrón",
+		"shortName": "L3D Synchrón",
 		"colour": "#ED7200",
 		"includeTypeInName": true,
 		"previewTemplate": "l3d-syn",
@@ -280,8 +280,8 @@
 	{
 		"id": "source",
 		"entityType": "piece",
-		"name": "Source pill",
-		"shortName": "SRC",
+		"name": "Zdroj",
+		"shortName": "Zdroj",
 		"colour": "#636363",
 		"includeTypeInName": true,
 		"previewTemplate": "source",
@@ -303,8 +303,8 @@
 	{
 		"id": "weather",
 		"entityType": "piece",
-		"name": "Weather",
-		"shortName": "WX",
+		"name": "Počasie Mapka",
+		"shortName": "Počasie Mapka",
 		"colour": "#17becf",
 		"includeTypeInName": true,
 		"previewTemplate": "weather",
@@ -331,11 +331,10 @@
 	{
 		"id": "headline",
 		"entityType": "piece",
-		"name": "Headline ILU",
-		"shortName": "HEADLINE",
+		"name": "Headline Clip",
+		"shortName": "Headline Clip",
 		"colour": "#9467bd",
 		"includeTypeInName": true,
-		"previewTemplate": "headline",
 		"payload": [
 			{
 				"id": "iluFile",
@@ -347,21 +346,6 @@
 				"id": "sourceDuration",
 				"label": "Source duration (ms)",
 				"type": "number"
-			},
-			{
-				"id": "iluPrerendered",
-				"label": "ILU prerendered/bypass",
-				"type": "boolean"
-			},
-			{
-				"id": "sourceEnabled",
-				"label": "Source",
-				"type": "boolean"
-			},
-			{
-				"id": "source",
-				"label": "Source text",
-				"type": "string"
 			},
 			{
 				"id": "volume",
@@ -402,8 +386,8 @@
 	{
 		"id": "ilu-zaver",
 		"entityType": "piece",
-		"name": "ILU Závěr",
-		"shortName": "ILUZAVER",
+		"name": "Záver Clip",
+		"shortName": "Záver Clip",
 		"colour": "#6f42c1",
 		"includeTypeInName": true,
 		"payload": [
@@ -430,8 +414,8 @@
 	{
 		"id": "logo-bug",
 		"entityType": "piece",
-		"name": "Logo Bug",
-		"shortName": "Logo",
+		"name": "Počítadlo",
+		"shortName": "Počítadlo",
 		"colour": "#7f7f7f",
 		"includeTypeInName": true,
 		"payload": [],
