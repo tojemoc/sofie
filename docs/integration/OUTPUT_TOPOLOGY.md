@@ -168,7 +168,7 @@ Legacy Caspar-switched looks use clip layer **111** instead of 120 (below CAM).
 | RE / piece | Caspar target |
 |------------|---------------|
 | `bg-loop` / baseline loop | LED **1-110** only |
-| `headline` ILU | LED **1-115** + optional **1-121** chrome |
+| `headline` ILU | LED **1-115** only — media-only, no 121 chrome |
 | `camera` | vMix: input layer 1 on the look input (no Caspar). Legacy: look **{ch}-115** `route://5` |
 | `doublebox-ilu` | look **116** (claimed slot) |
 | DoubleBox `db_loop` | look **118** (phase-locked — see `DOUBLEBOX-PGM.md`) |
