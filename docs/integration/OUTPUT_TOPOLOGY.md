@@ -127,7 +127,6 @@ Retired on vMix studios (mappings deleted): `casparcg_pgm_route*`,
 | Headline pod | `casparcg_led_pod_headline` | 112 | `assets/pod_headline` (headlines only) |
 | Calibration frame | `casparcg_led_testframe` | 114 | `assets/testframe` (pre-first-Take) |
 | Headline / záver ILU | `casparcg_ilu_player` | 115 | `clips/<name>` |
-| Optional ILU chrome | `casparcg_graphics_l3d` | 121 | `gfx/headline-fallback` |
 | Audio bed / headline SFX | `casparcg_audio_bed` | 80 | `loops/bg_music_{a\|c\|d}`, `assets/headline_sfx` |
 
 **Nothing else on LED.** No intro/znelka, no wipe, no `l3d-*`, no logo, no camera,
