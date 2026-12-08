@@ -30,7 +30,7 @@ are stable.
 | 112 | `casparcg_led_pod_headline` | `assets/pod_headline` | Headlines segment |
 | 114 | `casparcg_led_testframe` | `assets/testframe` | Pre-first-Take calibration |
 | 115 | `casparcg_ilu_player` | `clips/<headline>` / `clips/<zaver>` | Headline ILU; ilu-zaver avízo (PRELOAD lookahead so the Take is hot) |
-| 120–122 | `casparcg_graphics_ticker` / `_strap` / `_l3d` | — | Legacy; only `121 gfx/headline-fallback` chrome used |
+| 120–122 | `casparcg_graphics_ticker` / `_strap` / `_l3d` | — | Legacy; no active payload (`gfx/headline-fallback` retired/ignored) |
 | 123 | `casparcg_graphics_logo` (LED) | — | Deprecated — logo is PGM 123 |
 | 200 | `casparcg_effects_player` | — | **Do not use** (legacy KEYER bug) |
 | 990 | `casparcg_debug_label_led` | — | Optional burn-in |
@@ -38,7 +38,7 @@ are stable.
 **LED must not carry:** wipe, intro/outro, `l3d-*`, logo-bug, camera, story SYN.
 
 ```text
-990 debug      200 legacy   121 fallback chrome   115 ILU   114 testframe
+990 debug      200 legacy   121 retired           115 ILU   114 testframe
 112 pod        110 bg_loop  100 preview            80 bed
 ```
 
@@ -186,7 +186,7 @@ Opened once; looks sample via `PLAY {3|4}-115 route://5`. Never a second
 | `gfx/l3d-sjv` / `gfx/l3d-sport` | look 121 | SJV / Šport bars |
 | `gfx/l3d-odporucanie` | look 121 | End tip |
 | `gfx/pocasie` | look 121 | Weather HTML (warm-loads via idle preview) |
-| `gfx/headline-fallback` | LED 121 (optional) | ILU chrome only |
+| `gfx/headline-fallback` | — | Retired/ignored — headline ILUs are media-only |
 | `gfx/outro` / `gfx/logo-bug` / `gfx/source` | PGM | Overlays |
 | `gfx/logo-counter` | PGM 123 | Logo + elapsed counter |
 

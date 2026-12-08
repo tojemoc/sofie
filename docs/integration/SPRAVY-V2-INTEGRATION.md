@@ -49,8 +49,7 @@ templates expose `window.play() / stop() / update(data)`.
 
 | `clipName` | `update(data)` fields | Lands on |
 |------------|----------------------|----------|
-| `gfx/headline` | `iluFile`, `source` | LED 115 ILU media |
-| `gfx/headline-fallback` | `source` | LED 121 chrome (no text) |
+| `gfx/headline` | `iluFile` | LED 115 ILU media |
 | `gfx/l3d-headline` | `title`, `subtitle` (aliases `headline`/`subline`) | clean-GFX 4-121 (vMix) / PGM 2-121 (legacy) |
 | `gfx/l3d-mod` | `name`, `title` | clean-GFX 4-121 (vMix) / PGM 2-121 (legacy) |
 | `gfx/l3d-tema` | `headline` | look 121 |
@@ -63,9 +62,9 @@ templates expose `window.play() / stop() / update(data)`.
 | `gfx/outro` | — | PGM |
 | `gfx/logo-bug` | — | PGM 123, `OutOnRundownEnd` |
 
-**Removed — do not reference:** `gfx/l3d`, `gfx/mod-l3d`, `gfx/head-spravy`,
-`gfx/ticker`, `gfx/strap`, `gfx/wipe`, `gfx/head`, `gfx/fullscreen`,
-`gfx/l3d-predstavovak` (blueprints coerce old rundowns to `l3d-syn`/`l3d-mod`).
+**Removed — do not reference:** `gfx/headline-fallback` (retired/ignored; headline ILUs are media-only),
+`gfx/l3d`, `gfx/mod-l3d`, `gfx/head-spravy`, `gfx/ticker`, `gfx/strap`, `gfx/wipe`, `gfx/head`,
+`gfx/fullscreen`, `gfx/l3d-predstavovak` (blueprints coerce old rundowns to `l3d-syn`/`l3d-mod`).
 
 ## Media scaffold
 

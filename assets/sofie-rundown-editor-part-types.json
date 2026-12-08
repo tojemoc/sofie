@@ -2,9 +2,9 @@
 	{
 		"id": "ilu",
 		"entityType": "part",
-		"name": "ILU",
-		"shortName": "ILU",
-		"buttonLabel": "ILU",
+		"name": "Headline",
+		"shortName": "Headline",
+		"buttonLabel": "Headline",
 		"ingestType": "ILU",
 		"colour": "#9467bd",
 		"showInToolbar": true,
@@ -23,20 +23,17 @@
 				}
 			},
 			{
-				"pieceType": "video",
-				"optional": true,
-				"payload": {
-					"volume": 1
-				}
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
 	{
 		"id": "doublebox",
 		"entityType": "part",
-		"name": "DoubleBox",
-		"shortName": "DB",
-		"buttonLabel": "DoubleBox",
+		"name": "ILU",
+		"shortName": "ILU",
+		"buttonLabel": "ILU",
 		"ingestType": "DoubleBox",
 		"colour": "#6f42c1",
 		"showInToolbar": true,
@@ -59,11 +56,23 @@
 			},
 			{
 				"pieceType": "wipe",
-				"optional": true,
 				"payload": {
 					"fileName": "wipes/wipe",
 					"transition": "Double Box"
-				}
+				},
+				"optional": true
+			},
+			{
+				"pieceType": "logo-bug",
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
+			},
+			{
+				"pieceType": "source",
+				"optional": true
 			}
 		]
 	},
@@ -86,6 +95,18 @@
 				"payload": {
 					"volume": 1
 				}
+			},
+			{
+				"pieceType": "source",
+				"optional": true
+			},
+			{
+				"pieceType": "wipe",
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
@@ -112,6 +133,22 @@
 				"payload": {
 					"volume": 0.5
 				}
+			},
+			{
+				"pieceType": "source",
+				"optional": true
+			},
+			{
+				"pieceType": "wipe",
+				"payload": {
+					"fileName": "wipes/wipe_sjv",
+					"transition": "SJV"
+				},
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
@@ -138,6 +175,22 @@
 				"payload": {
 					"volume": 0.5
 				}
+			},
+			{
+				"pieceType": "source",
+				"optional": true
+			},
+			{
+				"pieceType": "wipe",
+				"payload": {
+					"fileName": "wipes/wipe_sport",
+					"transition": "Šport"
+				},
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
@@ -157,15 +210,19 @@
 				"payload": {
 					"camNo": 1
 				}
+			},
+			{
+				"pieceType": "l3d-mod",
+				"optional": true
 			}
 		]
 	},
 	{
 		"id": "ilu-zaver",
 		"entityType": "part",
-		"name": "ILU Závěr",
-		"shortName": "ZAVER",
-		"buttonLabel": "ZAVER",
+		"name": "Záver",
+		"shortName": "Záver",
+		"buttonLabel": "Záver",
 		"ingestType": "Cam",
 		"colour": "#6f42c1",
 		"showInToolbar": true,
@@ -188,11 +245,15 @@
 			},
 			{
 				"pieceType": "wipe",
-				"optional": true,
 				"payload": {
 					"fileName": "wipes/wipe",
-					"transition": "Zaver"
-				}
+					"transition": "Záver"
+				},
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
@@ -237,20 +298,28 @@
 	{
 		"id": "gfx",
 		"entityType": "part",
-		"name": "GFX",
-		"shortName": "GFX",
-		"buttonLabel": "GFX",
+		"name": "Weather",
+		"shortName": "Weather",
+		"buttonLabel": "Weather",
 		"ingestType": "GFX",
 		"colour": "#8c564b",
 		"showInToolbar": true,
 		"payload": [],
 		"defaultPieces": [
 			{
-				"pieceType": "l3d-syn",
+				"pieceType": "weather"
+			},
+			{
+				"pieceType": "wipe",
 				"payload": {
-					"name": "",
-					"role": ""
-				}
+					"fileName": "wipes/wipe_pocasie",
+					"transition": "Počasie"
+				},
+				"optional": true
+			},
+			{
+				"pieceType": "bg-music",
+				"optional": true
 			}
 		]
 	},
@@ -268,13 +337,23 @@
 		"defaultPieces": [
 			{
 				"pieceType": "intro"
-			},
+			}
+		]
+	},
+	{
+		"id": "outro",
+		"entityType": "part",
+		"name": "Outro",
+		"shortName": "Outro",
+		"buttonLabel": "Outro",
+		"ingestType": "Outro",
+		"colour": "#bcbd22",
+		"showInToolbar": true,
+		"autoNext": true,
+		"payload": [],
+		"defaultPieces": [
 			{
-				"pieceType": "bg-loop",
-				"optional": true,
-				"payload": {
-					"fileName": "loops/bg_loop"
-				}
+				"pieceType": "outro"
 			}
 		]
 	}

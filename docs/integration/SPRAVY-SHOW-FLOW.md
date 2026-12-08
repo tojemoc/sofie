@@ -10,7 +10,7 @@ Prerecorded daily workflow/source of truth: [`PRERECORDED-DAILY-WORKFLOW.md`](./
 
 | # | Block | LED (ch1) | Program (vMix look input) | Transition |
 |---|-------|-----------|---------------------------|------------|
-| 1 | Headlines (3×) | `bg_loop` + ILU (slot or bypass fullscreen) | Fullscreen cam + `l3d-headline` on clean GFX + logo-bug | — |
+| 1 | Headlines (3×) | `bg_loop` + fullscreen prerendered ILU | Fullscreen cam + `l3d-headline` on clean GFX + logo-bug | — |
 | 2 | Intro | `bg_loop` only | Intro overlay (`assets/intro_*`) on PGM layer 210 | — |
 | 3 | MOD | `bg_loop` | Fullscreen cam + `l3d-mod` | — |
 | 4 | Topic DoubleBox | `under_db_loop` (left half black / right half pre-rendered) | `db_loop` (118) over CAM pane + ILU left + topic L3D + bug | Stinger into topic / new story |
@@ -66,15 +66,16 @@ than the clip so it cannot overflow into the next SYN even if Takes are early.
 - Headlines: each Take also PLAYs `assets/headline_sfx` (disk `headline_sfx.wav`) on
   LED+PGM audio beds, delayed **400 ms** on a segment's first headline and **300 ms**
   on later ones. Line1/line2 copy lives only on **`l3d-headline`**
-  (`headline`/`subline`) — the Headline ILU piece is media/bypass/`volume` only;
+  (`headline`/`subline`) — the Headline ILU piece is media/`volume` only;
   payload `headline`/`subline` on that piece type are ignored.
 - Závěr + Avízo: `ilu-zaver` windowed (~`PGM_DOUBLEBOX_ILU_FILL`, ≈60–68%) on **LED 115**
   over `zaver_loop`. The claimed look keeps fullscreen CAM + `l3d-odporucanie` — never
   routed to LED, never composed as DoubleBox (`isDoubleBoxLook` veto).
 
-## ILU bypass
+## Headline ILU media
 
-`headline.iluPrerendered` (bypass) ON → alpha `.mov` FILL `0 0 1 1` on LED over `bg_loop`
-(+ `assets/pod_headline` on layer 112 during headlines).
-OFF → cover-cropped slot + `gfx/headline-fallback` chrome (no squish).
-Default ILU mixer volume is **0.5** when RE leaves volume unset.
+Headline ILUs are always prerendered alpha `.mov` clips: FILL `0 0 1 1` on LED over
+`bg_loop` (+ `assets/pod_headline` on layer 112 during headlines). Legacy
+`iluPrerendered` / `bypass` payload flags and the `gfx/headline-fallback` HTML chrome
+path are retired and ignored. Default ILU mixer volume is **0.5** when RE leaves
+volume unset.

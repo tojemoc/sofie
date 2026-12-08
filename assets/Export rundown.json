@@ -676,10 +676,7 @@
       "start": 0,
       "payload": {
         "volume": 0.5,
-        "iluFile": "clips/HEADLINE1.mov",
-        "sourceEnabled": false,
-        "source": "",
-        "iluPrerendered": true
+        "iluFile": "clips/HEADLINE1.mov"
       },
       "editorChecked": false,
       "id": "part-headlines-1-headline1-1-headline",
@@ -697,10 +694,7 @@
       "start": 0,
       "payload": {
         "volume": 0.5,
-        "iluFile": "clips/HEADLINE2.mov",
-        "sourceEnabled": false,
-        "source": "",
-        "iluPrerendered": true
+        "iluFile": "clips/HEADLINE2.mov"
       },
       "editorChecked": false,
       "id": "part-headlines-2-headline2-1-headline",
@@ -718,10 +712,7 @@
       "start": 0,
       "payload": {
         "volume": 0.5,
-        "iluFile": "clips/HEADLINE3.mov",
-        "sourceEnabled": false,
-        "source": "",
-        "iluPrerendered": true
+        "iluFile": "clips/HEADLINE3.mov"
       },
       "editorChecked": false,
       "id": "part-headlines-3-headline3-1-headline",

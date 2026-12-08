@@ -92,7 +92,7 @@ originals stash on the piece and restore on re-arm / re-next / cancel.
 | CAM DoubleBox pane | vMix look-input layer 1 (DVE) | blueprint `PGM_DOUBLEBOX_CAMERA_FILL` `0.2 0.072 0.8 0.8` → layer 1 `{zoom 0.8, panX 0.2, panY ~0.06}` |
 | CAM fullscreen (headlines/MOD/ZAVER) | vMix look-input layer 1 | full frame |
 | `db_loop` frame | look 118 | full frame alpha |
-| Headline ILU (LED) | LED 115 | `0.08 0.15 0.62 0.73` (bypass OFF); `0 0 1 1` (bypass ON) |
+| Headline ILU (LED) | LED 115 | `0 0 1 1` (media-only prerendered headline path) |
 
 **Tuning the embedded CAM framing:** the blueprints reassert the look input's
 layer-1 transform on every Take (`vmixLayerTransformFromFill`), so a manual
