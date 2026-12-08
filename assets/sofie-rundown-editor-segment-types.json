@@ -9,43 +9,232 @@
 		"showInToolbar": true,
 		"payload": [],
 		"defaultParts": [
-			{ "partType": "ilu", "name": "Headline 1" },
-			{ "partType": "ilu", "name": "Headline 2" },
-			{ "partType": "ilu", "name": "Headline 3" }
+			{
+				"partType": "ilu",
+				"name": "HEADLINE1",
+				"defaultPieces": [
+					{
+						"pieceType": "headline",
+						"name": "HEADLINE1.mov",
+						"payload": { "iluFile": "clips/HEADLINE1.mov" }
+					},
+					{ "pieceType": "l3d-headline" },
+					{
+						"pieceType": "camera",
+						"name": "Cam 1",
+						"payload": { "camNo": 1 }
+					},
+					{
+						"pieceType": "bg-music",
+						"name": "BGM: bg_music_a.wav",
+						"payload": { "fileName": "loops/bg_music_a.wav" }
+					}
+				]
+			},
+			{
+				"partType": "ilu",
+				"name": "HEADLINE2",
+				"defaultPieces": [
+					{
+						"pieceType": "headline",
+						"name": "HEADLINE2.mov",
+						"payload": { "iluFile": "clips/HEADLINE2.mov" }
+					},
+					{ "pieceType": "l3d-headline" },
+					{
+						"pieceType": "camera",
+						"name": "Cam 1",
+						"payload": { "camNo": 1 }
+					}
+				]
+			},
+			{
+				"partType": "ilu",
+				"name": "HEADLINE3",
+				"defaultPieces": [
+					{
+						"pieceType": "headline",
+						"name": "HEADLINE3.mov",
+						"payload": { "iluFile": "clips/HEADLINE3.mov" }
+					},
+					{ "pieceType": "l3d-headline" },
+					{
+						"pieceType": "camera",
+						"name": "Cam 1",
+						"payload": { "camNo": 1 }
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "opening",
+		"entityType": "segment",
+		"name": "Intro",
+		"shortName": "IN",
+		"buttonLabel": "Intro",
+		"colour": "#666666",
+		"showInToolbar": true,
+		"payload": [],
+		"defaultParts": [
+			{
+				"partType": "intro",
+				"name": "Intro",
+				"defaultPieces": [
+					{
+						"pieceType": "intro",
+						"name": "INTRO: intro_michal.mov",
+						"payload": { "fileName": "assets/intro_michal.mov" }
+					}
+				]
+			},
+			{
+				"partType": "cam",
+				"name": "Cam",
+				"defaultPieces": [
+					{
+						"pieceType": "camera",
+						"name": "Cam 1",
+						"payload": { "camNo": 1 }
+					},
+					{ "pieceType": "l3d-mod" }
+				]
+			}
 		]
 	},
 	{
 		"id": "story",
 		"entityType": "segment",
 		"name": "Long story",
-		"shortName": "Story",
+		"shortName": "LS",
 		"buttonLabel": "Long story",
-		"colour": "#1f77b4",
+		"colour": "#6f42c1",
 		"showInToolbar": true,
 		"payload": [],
 		"defaultParts": [
-			{ "partType": "cam", "name": "Cam intro" },
+			{ "partType": "doublebox", "name": "ILU 1" },
 			{ "partType": "syn", "name": "SYN" },
-			{ "partType": "vo", "name": "VO" }
+			{ "partType": "doublebox", "name": "ILU 2" }
 		]
 	},
 	{
-		"id": "opening",
+		"id": "short-story",
 		"entityType": "segment",
-		"name": "Opening",
-		"shortName": "OP",
-		"buttonLabel": "Opening",
-		"colour": "#8c564b",
+		"name": "Short story",
+		"shortName": "SS",
+		"buttonLabel": "Short story",
+		"colour": "#845ec2",
 		"showInToolbar": true,
 		"payload": [],
 		"defaultParts": [
-			{ "partType": "gfx", "name": "Téma" },
-			{ "partType": "gfx", "name": "Moderátor", "defaultPieces": [{ "pieceType": "l3d-mod" }] },
+			{ "partType": "doublebox", "name": "ILU" },
+			{ "partType": "syn", "name": "SYN" }
+		]
+	},
+	{
+		"id": "sjv",
+		"entityType": "segment",
+		"name": "SJV",
+		"shortName": "SJV",
+		"buttonLabel": "SJV",
+		"colour": "#ED7200",
+		"showInToolbar": true,
+		"payload": [],
+		"defaultParts": [
 			{
-				"partType": "gfx",
-				"name": "Headline L3D",
-				"defaultPieces": [{ "pieceType": "l3d-headline" }]
-			}
+				"partType": "sjv",
+				"name": "SJV 1",
+				"defaultPieces": [
+					{
+						"pieceType": "wipe",
+						"name": "WIPE: wipe_sjv.mov",
+						"payload": {
+							"fileName": "wipes/wipe_sjv.mov",
+							"transition": "SJV"
+						}
+					},
+					{
+						"pieceType": "video",
+						"payload": { "volume": 0.5 }
+					},
+					{
+						"pieceType": "l3d-sjv",
+						"payload": {
+							"kicker": "SPRÁVY JEDNOU VETOU",
+							"headline": ""
+						}
+					}
+				]
+			},
+			{ "partType": "sjv", "name": "SJV 2" }
+		]
+	},
+	{
+		"id": "sport",
+		"entityType": "segment",
+		"name": "Šport",
+		"shortName": "SPORT",
+		"buttonLabel": "Šport",
+		"colour": "#2ca02c",
+		"showInToolbar": true,
+		"payload": [],
+		"defaultParts": [
+			{
+				"partType": "sport",
+				"name": "Šport 1",
+				"defaultPieces": [
+					{
+						"pieceType": "wipe",
+						"name": "WIPE: wipe_sport.mov",
+						"payload": {
+							"fileName": "wipes/wipe_sport.mov",
+							"transition": "Šport"
+						}
+					},
+					{
+						"pieceType": "video",
+						"payload": { "volume": 0.5 }
+					},
+					{
+						"pieceType": "l3d-sport",
+						"payload": {
+							"kicker": "ŠPORT",
+							"headline": ""
+						}
+					},
+					{
+						"pieceType": "bg-music",
+						"name": "BGM: bg_music_c.wav",
+						"payload": { "fileName": "loops/bg_music_c.wav" }
+					}
+				]
+			},
+			{ "partType": "sport", "name": "Šport 2" }
+		]
+	},
+	{
+		"id": "pocasie",
+		"entityType": "segment",
+		"name": "Počasie",
+		"shortName": "WX",
+		"buttonLabel": "Počasie",
+		"colour": "#17becf",
+		"showInToolbar": true,
+		"payload": [],
+		"defaultParts": [{ "partType": "gfx", "name": "Počasie" }]
+	},
+	{
+		"id": "zaver-avizo",
+		"entityType": "segment",
+		"name": "Záver + avízo",
+		"shortName": "END",
+		"buttonLabel": "Záver + avízo",
+		"colour": "#bcbd22",
+		"showInToolbar": true,
+		"payload": [],
+		"defaultParts": [
+			{ "partType": "ilu-zaver", "name": "Záver" },
+			{ "partType": "outro", "name": "Outro" }
 		]
 	},
 	{
