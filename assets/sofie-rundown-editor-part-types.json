@@ -57,7 +57,7 @@
 			{
 				"pieceType": "wipe",
 				"payload": {
-					"fileName": "wipes/wipe",
+					"fileName": "wipes/wipe.mov",
 					"transition": "Double Box"
 				},
 				"optional": true
@@ -141,7 +141,7 @@
 			{
 				"pieceType": "wipe",
 				"payload": {
-					"fileName": "wipes/wipe_sjv",
+					"fileName": "wipes/wipe_sjv.mov",
 					"transition": "SJV"
 				},
 				"optional": true
@@ -183,7 +183,7 @@
 			{
 				"pieceType": "wipe",
 				"payload": {
-					"fileName": "wipes/wipe_sport",
+					"fileName": "wipes/wipe_sport.mov",
 					"transition": "Šport"
 				},
 				"optional": true
@@ -246,10 +246,9 @@
 			{
 				"pieceType": "wipe",
 				"payload": {
-					"fileName": "wipes/wipe",
+					"fileName": "wipes/wipe.mov",
 					"transition": "Záver"
-				},
-				"optional": true
+				}
 			},
 			{
 				"pieceType": "bg-music",
@@ -312,14 +311,15 @@
 			{
 				"pieceType": "wipe",
 				"payload": {
-					"fileName": "wipes/wipe_pocasie",
+					"fileName": "wipes/wipe_pocasie.mov",
 					"transition": "Počasie"
-				},
-				"optional": true
+				}
 			},
 			{
 				"pieceType": "bg-music",
-				"optional": true
+				"payload": {
+					"fileName": "loops/bg_music_d.wav"
+				}
 			}
 		]
 	},
@@ -353,7 +353,10 @@
 		"payload": [],
 		"defaultPieces": [
 			{
-				"pieceType": "outro"
+				"pieceType": "outro",
+				"payload": {
+					"fileName": "assets/outro.mov"
+				}
 			}
 		]
 	}
